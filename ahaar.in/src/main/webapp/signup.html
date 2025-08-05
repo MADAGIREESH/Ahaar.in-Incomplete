@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AHAAR</title>
+<link href="https://fonts.cdnfonts.com/css/amoera" rel="stylesheet">
+
+<style>
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	background-color: #f0f4f8;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+form {
+	background-color: #ffffff;
+	padding: 40px;
+	border-radius: 12px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+	width: 400px;
+}
+
+table {
+	width: 100%;
+}
+
+td {
+	padding: 12px 10px;
+	vertical-align: top;
+}
+
+label {
+	font-weight: 600;
+	color: #333;
+}
+
+.input {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	transition: all 0.3s ease;
+}
+
+.input::hover {
+	background-color: #f9f9f9;
+	border-color: #888;
+}
+
+.input:focus {
+	outline: none;
+	border-color: #007bff;
+	box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+	background-color: #fff;
+}
+
+input[type="submit"] {
+	background-color: #007bff;
+	color: white;
+	padding: 10px 18px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+	background-color: #0056b3;
+}
+
+h2 {
+	text-align: center;
+	margin-bottom: 20px;
+	color: #007bff;
+	font-family: 'Amoera', sans-serif;
+}
+</style>
+</head>
+
+<body>
+	<form action="signup" method="post">
+		<h2>Ahaar Sign In</h2>
+		<table>
+			<tr>
+				<td><label>Username:</label></td>
+				<td><input type="text" class="input" placeholder="Ex: gireesh"
+					name="username"></td>
+			</tr>
+			<tr>
+				<td><label>Password:</label></td>
+				<td><input type="password" class="input" name="password"></td>
+			</tr>
+			<tr>
+				<td><label>Email:</label></td>
+				<td><input type="email" class="input"
+					placeholder="abd@gmail.com" name="email"></td>
+			</tr>
+			<tr>
+				<td><label>Phone No:</label></td>
+				<td><input type="tel" class="input" placeholder="+918978386367"
+					name="phonenumber"></td>
+			</tr>
+			<tr>
+				<td><label>Role:</label></td>
+				<td><select name="role" class="input" required>
+						<option value="" disabled selected>Select your role</option>
+						<option value="SuperAdmin">SuperAdmin</option>
+						<option value="DeliveryAgent">DeliveryAgent</option>
+						<option value="Customer">Customer</option>
+				</select></td>
+			</tr>
+			<tr>
+				<td><label>Address:</label></td>
+				<td><input type="text" class="input" name="address"></td>
+			</tr>
+			<tr>
+				<td colspan="2" style="text-align: center;"><input
+					type="submit" value="SIGN IN"></td>
+			</tr>
+		</table>
+	</form>
+</body>
+</html>
